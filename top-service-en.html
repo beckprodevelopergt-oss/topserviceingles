@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Top Service EN – Legendarios Training Center</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #0a0a0a; color: #fff; font-family: 'Arial', sans-serif; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* HEADER */
+    header {
+      background: #0a0a0a;
+      padding: 16px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #222;
+    }
+    header .logo img { height: 50px; }
+    header nav { display: flex; gap: 32px; font-size: 14px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+    header nav a:hover { color: #c8a96e; }
+    header .lang-flags { display: flex; gap: 10px; align-items: center; }
+    header .lang-flags a {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border: 1px solid #444;
+      border-radius: 4px;
+      letter-spacing: 1px;
+    }
+    header .lang-flags a.active { border-color: #c8a96e; color: #c8a96e; }
+    header .student-btn {
+      background: transparent;
+      border: 1px solid #c8a96e;
+      color: #c8a96e;
+      padding: 8px 20px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    header .student-btn:hover { background: #c8a96e; color: #000; }
+
+    /* HERO */
+    .hero {
+      background: #0a0a0a;
+      text-align: center;
+      padding: 60px 40px 40px;
+    }
+    .hero img.hero-banner { width: 100%; max-width: 900px; margin: 0 auto 30px; }
+
+    /* CTA BUTTON */
+    .cta-btn {
+      display: inline-block;
+      margin: 20px auto;
+      padding: 16px 48px;
+      background: #c8a96e;
+      color: #000;
+      font-weight: 900;
+      font-size: 14px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+    }
+    .cta-btn:hover { background: #b8954f; }
+
+    /* CERT SECTION */
+    .cert-section {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 40px;
+      text-align: center;
+    }
+    .cert-section h2 {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .cert-section h2 span { display: block; }
+    .cert-section p { font-size: 15px; line-height: 1.9; color: #ccc; margin-bottom: 16px; }
+    .cert-section ul { list-style: none; text-align: left; margin: 16px auto; max-width: 600px; }
+    .cert-section ul li { padding: 6px 0; padding-left: 20px; position: relative; color: #ccc; font-size: 15px; line-height: 1.7; }
+    .cert-section ul li::before { content: "–"; position: absolute; left: 0; color: #c8a96e; }
+    .cert-section .highlight { color: #c8a96e; font-weight: 700; }
+
+    /* MODULES */
+    .modules {
+      background: #111;
+      padding: 60px 40px;
+      text-align: center;
+    }
+    .modules h2 {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 40px;
+    }
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .modules-grid img { width: 100%; border: 1px solid #2a2a2a; }
+
+    /* KIT SECTION */
+    .kit-section {
+      background: #0a0a0a;
+      padding: 60px 40px;
+      text-align: center;
+    }
+    .kit-section h2 {
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 40px;
+    }
+    .kit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      max-width: 800px;
+      margin: 0 auto 40px;
+    }
+    .kit-card { text-align: center; }
+    .kit-card img { width: 100%; margin-bottom: 14px; }
+    .kit-card h3 { font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: #c8a96e; }
+
+    /* ANNUAL CERT */
+    .annual-cert {
+      background: #111;
+      padding: 60px 40px;
+      text-align: center;
+    }
+    .annual-cert h2 {
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 30px;
+    }
+    .annual-cert img { max-width: 600px; margin: 0 auto 24px; }
+
+    /* FOOTER */
+    footer {
+      background: #000;
+      padding: 50px 40px 30px;
+      text-align: center;
+    }
+    footer img { max-width: 200px; margin: 0 auto 24px; }
+    footer .contact { font-size: 14px; color: #aaa; margin-bottom: 20px; line-height: 1.8; }
+    footer .contact strong { color: #fff; }
+    footer .copy { font-size: 12px; color: #555; margin-bottom: 10px; }
+    footer .legal { font-size: 12px; color: #555; }
+    footer .legal a { color: #c8a96e; }
+    footer .bottom-logo img { max-width: 160px; margin: 20px auto 0; }
+
+    @media (max-width: 768px) {
+      header { flex-direction: column; gap: 16px; padding: 16px 20px; }
+      .modules-grid { grid-template-columns: repeat(2, 1fr); }
+      .kit-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <a href="home-en.html">
+        <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/01/logo_03.png" alt="Legendarios Training Center" />
+      </a>
+    </div>
+    <nav>
+      <a href="home-en.html">Home</a>
+      <a href="top-service-en.html">Top Service</a>
+    </nav>
+    <div class="lang-flags">
+      <a href="https://legendariostrainingcenter.com/?page_id=65">PT</a>
+      <a href="https://legendariostrainingcenter.com/?page_id=340">ES</a>
+      <a href="top-service-en.html" class="active">EN</a>
+    </div>
+    <a href="https://global.legendariostrainingcenter.com/" class="student-btn" target="_blank">Student Access</a>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero" id="comence">
+    <img class="hero-banner" src="https://legendariostrainingcenter.com/wp-content/uploads/2025/01/Landign2_08-1024x429.png" alt="Top Service" />
+    <a href="#comence" class="cta-btn">Register Here</a>
+  </section>
+
+  <!-- CERTIFICATION INFO -->
+  <section class="cert-section">
+    <h2>Official Mandatory<span>Certification of Legendarios</span></h2>
+    <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/01/Landign2_08-1024x429.png" alt="" style="margin: 30px auto;" />
+    <a href="#comence" class="cta-btn">Register Here</a>
+
+    <p style="margin-top:40px;">This training is essential for those who want to be part of the TOP Legendarios experiences.</p>
+    <p>Developed by the Global Legendarios team, it will immerse you in the unique essence of Legendarios, reveal our methodologies, provide key information about the TOP, and help you understand the purpose and passion behind our service.</p>
+
+    <p class="highlight" style="margin-top:24px;">💡 Course content:</p>
+    <ul>
+      <li>4 structured modules</li>
+      <li>19 classes focused on essence, standardization, and excellence</li>
+    </ul>
+
+    <p style="margin-top:24px;">Prepare to become a benchmark in exceptional service and take TOP experiences to the next level.</p>
+    <p><strong>Your path to greatness starts here.</strong></p>
+  </section>
+
+  <!-- 6 TRAINING MODULES -->
+  <section class="modules">
+    <h2>6 Training Modules</h2>
+    <div class="modules-grid">
+      <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/05/Artboard-2.png" alt="Module 1" />
+      <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/05/Artboard-3.png" alt="Module 2" />
+      <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/05/Artboard-4.png" alt="Module 3" />
+      <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/05/Artboard-5.png" alt="Module 4" />
+      <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/05/Artboard-6.png" alt="Module 5" />
+      <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/05/Artboard-7.png" alt="Module 6" />
+    </div>
+  </section>
+
+  <!-- KIT TOP SERVICE -->
+  <section class="kit-section">
+    <h2>Top Service Kit</h2>
+    <div class="kit-grid">
+      <div class="kit-card">
+        <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/01/Landign2_25.png" alt="Diploma" />
+        <h3>Diploma</h3>
+      </div>
+      <div class="kit-card">
+        <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/01/Landign2_27.png" alt="Patch" />
+        <h3>Patch</h3>
+      </div>
+      <div class="kit-card">
+        <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/05/PIN-1024x729.png" alt="Service Pin" />
+        <h3>Service Pin</h3>
+      </div>
+    </div>
+    <a href="#comence" class="cta-btn">Register Here</a>
+  </section>
+
+  <!-- ANNUAL CERTIFICATION -->
+  <section class="annual-cert">
+    <h2>Annual Certification 2025</h2>
+    <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/01/Landign2_08-1024x429.png" alt="Annual Certification" />
+    <a href="https://ticketandgo.com.br/#/top-service-certificacao-global-legendarios-uses?id=b20119a7a-dbee-411c-9024-a241a7b4af2a_e3f66bf72-f2dc-4a0e-877c-14cef9b71e29" class="cta-btn" target="_blank">Register Here</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/01/Landign_38.png" alt="Legendarios" />
+    <div class="contact">
+      <strong>info@loslegendarios.org</strong><br/>
+      +1 801 5678 7943
+    </div>
+    <div class="copy">© 2025 Legendarios Internacional. Established since 2015 – Guatemala</div>
+    <div class="legal">All rights reserved · <a href="#">Privacy Policy</a></div>
+    <div class="bottom-logo">
+      <img src="https://legendariostrainingcenter.com/wp-content/uploads/2025/01/Landign_35.png" alt="" />
+    </div>
+  </footer>
+
+</body>
+</html>
